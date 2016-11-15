@@ -1,0 +1,1 @@
+See [DESIGN.md](https://github.com/whoa-algebraic/game-off-2016/blob/master/Assets/.documentation/DESIGN.md)

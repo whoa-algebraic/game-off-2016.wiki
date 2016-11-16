@@ -15,8 +15,9 @@ Awoken from her slumber, Ursula rubs her eyes in an attempt to get her bearings.
 ### In game
 ![sample room with platform art](room with platform art.png)
 ![Sample room tiles](sampleRoomTiles.png)
-### springsheet.png
-![Platformer Pixel Arts](../Tiled2Unity/Textures/spritesheet.png)
+### spritesheet.png
+![Platformer Pixel Arts](https://github.com/whoa-algebraic/game-off-2016/blob/master/Assets/Tiled2Unity/Textures/spritesheet.png)
+
 spritesheet.png source: [https://constructg.com/game-graphics/](https://constructg.com/game-graphics/)
 
 # Inspirations

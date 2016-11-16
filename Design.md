@@ -13,6 +13,7 @@ Awoken from her slumber, Ursula rubs her eyes in an attempt to get her bearings.
 
 ## Room Design
 ### In game
+![sample room with platform art](room with platform art.png)
 ![Sample room tiles](sampleRoomTiles.png)
 ### springsheet.png
 ![Platformer Pixel Arts](../Tiled2Unity/Textures/spritesheet.png)

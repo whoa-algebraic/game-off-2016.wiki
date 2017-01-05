@@ -15,8 +15,5 @@ Download location: [https://unity3d.com/get-unity/download/archive](https://unit
 
 Download location: [https://github.com/bjorn/tiled/releases/tag/v0.17.1](https://github.com/bjorn/tiled/releases/tag/v0.17.1)
 
-## Synfig
-
-> Synfig Studio is a free and open-source 2D animation software, designed as powerful industrial-strength solution for creating film-quality animation using a vector and bitmap artwork. It eliminates the need to create animation frame-by frame, allowing you to produce 2D animation of a higher quality with fewer people and resources. Synfig Studio is available for Windows, Linux and MacOS X.
-
-[Synfig Studio :: Home](http://www.synfig.org/cms/) 
+## Tools
+[See the tools wiki page.](tools)
